@@ -1,0 +1,13 @@
+ {
+            "nombre": "Juan",
+            "apellido": "Pérez",
+            "edad": 30,
+            "correo": "juan@example.com",
+            "suscrito": true,
+            "aficiones": ["fútbol", "música", "viajar"],
+            "direccion": { 
+                "calle": "Calle Principal",
+                "ciudad": "Ciudad Ejemplo",
+                "codigoPostal": "12345"
+            }
+        }
